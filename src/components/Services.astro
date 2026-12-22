@@ -1,0 +1,35 @@
+---
+const services = [
+	{ title: 'Lorem ipsum', blurb: 'Dolor sit amet, consectetur adipiscing elit.' },
+	{ title: 'Tempor incididunt', blurb: 'Ut labore et dolore magna aliqua enim.' },
+	{ title: 'Quis nostrud', blurb: 'Exercitation ullamco laboris nisi ut aliquip.' },
+	{ title: 'Duis aute', blurb: 'Irure dolor in reprehenderit in voluptate.' },
+	{ title: 'Excepteur sint', blurb: 'Occaecat cupidatat non proident sunt in culpa.' },
+	{ title: 'Mollit anim', blurb: 'Id est laborum sed ut perspiciatis unde.' },
+];
+---
+
+<section id="services" class="section section--alt" aria-labelledby="services-title">
+	<div class="container">
+		<div class="section__intro">
+			<h2 id="services-title">Consectetur adipiscing elit</h2>
+			<p>
+				Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+				ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
+			</p>
+		</div>
+		<ul class="grid grid--3">
+			{
+				services.map(({ title, blurb }) => (
+					<li class="card service-card">
+						<h3>{title}</h3>
+						<p>{blurb}</p>
+						<a href="#">
+							Learn more<span class="visually-hidden">: {title}</span>
+						</a>
+					</li>
+				))
+			}
+		</ul>
+	</div>
+</section>

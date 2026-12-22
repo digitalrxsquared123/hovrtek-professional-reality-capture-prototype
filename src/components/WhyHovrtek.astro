@@ -1,0 +1,47 @@
+---
+// Icons are 24x24 stroke paths.
+const features = [
+	{
+		title: 'Lorem ipsum dolor',
+		text: 'Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+		icon: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18ZM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM12 1v4M12 19v4M1 12h4M19 12h4',
+	},
+	{
+		title: 'Ut enim minim',
+		text: 'Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea.',
+		icon: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18ZM12 7v5l3 3',
+	},
+	{
+		title: 'Duis aute irure',
+		text: 'In reprehenderit in voluptate velit esse cillum dolore eu fugiat.',
+		icon: 'M12 2l9 5v10l-9 5-9-5V7l9-5ZM3 7l9 5 9-5M12 12v10',
+	},
+	{
+		title: 'Excepteur sint',
+		text: 'Occaecat cupidatat non proident, sunt in culpa qui officia deserunt.',
+		icon: 'M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5l8-3ZM8.5 12l2.5 2.5 4.5-5',
+	},
+];
+---
+
+<section id="about" class="section" aria-labelledby="why-title">
+	<div class="container">
+		<div class="section__intro">
+			<h2 id="why-title">Sed ut perspiciatis unde omnis</h2>
+			<p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit sed quia.</p>
+		</div>
+		<ul class="grid grid--4">
+			{
+				features.map(({ title, text, icon }) => (
+					<li class="feature">
+						<svg class="feature__icon" viewBox="0 0 24 24" aria-hidden="true">
+							<path d={icon} />
+						</svg>
+						<h3>{title}</h3>
+						<p>{text}</p>
+					</li>
+				))
+			}
+		</ul>
+	</div>
+</section>

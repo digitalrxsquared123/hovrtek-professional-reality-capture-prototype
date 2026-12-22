@@ -1,0 +1,46 @@
+---
+const projects = [
+	{
+		title: 'Lorem ipsum dolor sit amet',
+		points: ['Consectetur adipiscing elit', 'Sed do eiusmod tempor', 'Ut labore et dolore magna'],
+	},
+	{
+		title: 'Ut enim ad minim veniam',
+		points: ['Quis nostrud exercitation', 'Ullamco laboris nisi', 'Aliquip ex ea commodo'],
+	},
+	{
+		title: 'Duis aute irure dolor',
+		points: ['Reprehenderit in voluptate', 'Velit esse cillum dolore', 'Eu fugiat nulla pariatur'],
+	},
+];
+---
+
+<section class="section" aria-labelledby="projects-title">
+	<div class="container">
+		<div class="section__intro">
+			<h2 id="projects-title">At vero eos et accusamus</h2>
+			<p>Et harum quidem rerum facilis est et expedita distinctio nam libero tempore.</p>
+		</div>
+		<ul class="grid grid--3">
+			{
+				projects.map(({ title, points }) => (
+					<li class="card project-card">
+						<img
+							src="https://placehold.co/600x400/092455/ffffff?text=Image"
+							alt="Placeholder for a project image"
+							width="600"
+							height="400"
+							loading="lazy"
+						/>
+						<div class="project-card__body">
+							<h3>{title}</h3>
+							<ul class="bullets">
+								{points.map((point) => <li>{point}</li>)}
+							</ul>
+						</div>
+					</li>
+				))
+			}
+		</ul>
+	</div>
+</section>

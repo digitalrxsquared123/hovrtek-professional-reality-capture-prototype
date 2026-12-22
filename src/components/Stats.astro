@@ -1,0 +1,23 @@
+---
+const stats = [
+	{ value: '000+', caption: 'Lorem ipsum dolor sit' },
+	{ value: '00%', caption: 'Consectetur adipiscing elit' },
+	{ value: '00/0', caption: 'Sed do eiusmod tempor' },
+	{ value: '0,000', caption: 'Ut labore et dolore' },
+];
+---
+
+<section class="stats" aria-label="Key figures">
+	<div class="container">
+		<dl class="grid grid--4">
+			{
+				stats.map(({ value, caption }) => (
+					<div class="stat">
+						<dt>{caption}</dt>
+						<dd>{value}</dd>
+					</div>
+				))
+			}
+		</dl>
+	</div>
+</section>

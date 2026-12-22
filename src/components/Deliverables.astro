@@ -1,0 +1,31 @@
+---
+const items = [
+	'Lorem ipsum dolor sit amet consectetur',
+	'Sed do eiusmod tempor incididunt ut labore',
+	'Ut enim ad minim veniam quis nostrud',
+	'Duis aute irure dolor in reprehenderit',
+	'Excepteur sint occaecat cupidatat non proident',
+];
+---
+
+<section class="section section--alt" aria-labelledby="deliverables-title">
+	<div class="container split">
+		<img
+			src="https://placehold.co/800x600/092455/ffffff?text=Image"
+			alt="Placeholder for a deliverables image"
+			width="800"
+			height="600"
+			loading="lazy"
+		/>
+		<div>
+			<h2 id="deliverables-title">Quis autem vel eum iure</h2>
+			<p>
+				Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+				ut labore et dolore magna aliqua.
+			</p>
+			<ul class="bullets">
+				{items.map((item) => <li>{item}</li>)}
+			</ul>
+		</div>
+	</div>
+</section>

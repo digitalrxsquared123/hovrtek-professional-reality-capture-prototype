@@ -1,0 +1,44 @@
+---
+// Icons are 24x24 stroke paths.
+const socials = [
+	{ label: 'LinkedIn', icon: 'M4 9v11M4 4v.01M9 20V9M9 14c0-3 2-5 5-5s5 2 5 5v6' },
+	{ label: 'Facebook', icon: 'M17 3h-2a4 4 0 0 0-4 4v14M7 12h9' },
+	{ label: 'Instagram', icon: 'M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4ZM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM17.5 6.5v.01' },
+	{ label: 'YouTube', icon: 'M5 5h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3ZM10 9l5 3-5 3V9Z' },
+];
+---
+
+<footer id="contact" class="site-footer on-dark">
+	<div class="container site-footer__inner">
+		<div>
+			<a class="logo" href="/">
+				<span class="logo__name">Hovrtek</span>
+				<span class="logo__tagline">Professional Reality Capture</span>
+			</a>
+			<ul class="socials">
+				{
+					socials.map(({ label, icon }) => (
+						<li>
+							<a href="#" aria-label={label}>
+								<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+									<path d={icon} />
+								</svg>
+							</a>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+		<address>
+			<p>000 Lorem Ipsum Street<br />Dolor Sit, AM 00000</p>
+			<p><a href="tel:+15555550100">(555) 555-0100</a></p>
+			<p><a href="mailto:info@example.com">info@example.com</a></p>
+		</address>
+		<div class="site-footer__action">
+			<a class="btn btn--accent" href="mailto:info@example.com">Get in touch</a>
+		</div>
+	</div>
+	<div class="site-footer__bottom">
+		<p class="container">&copy; {new Date().getFullYear()} Hovrtek. Lorem ipsum dolor sit amet.</p>
+	</div>
+</footer>
